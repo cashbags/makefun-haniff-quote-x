@@ -12,6 +12,7 @@
 //
 // Verified in-session 2 Dec 2026 (Node v24.22.1): the run above copies POST.json byte-for-byte,
 // out/POST.json sha256 add664308ae533c489a4ac5720e0f6476b234ff4ce5aaddb87b514e2b6cbf166. No behaviour changed.
+// Re-verified after that header edit: a second run writes the same bytes (same sha256).
 
 import { copyFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
